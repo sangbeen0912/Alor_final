@@ -1,0 +1,7 @@
+{
+  "name": "TftPrototype.Editor",
+  "rootNamespace": "TftPrototype.Editor",
+  "references": ["TftPrototype.Core", "TftPrototype.Runtime"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

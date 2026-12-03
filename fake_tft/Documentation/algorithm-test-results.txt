@@ -1,0 +1,59 @@
+TFT algorithm checks
+Rules: PrototypeRules-1.1-items-traits-no-skills
+OriginalVerified=false; synthetic fixtures; no game build generated
+UTC: 2026-12-03T11:14:39.7985064Z
+PASS DATA01 invalid references rejected
+PASS HEX01 symmetric adjacency and distance
+PASS PATH01 shortest path to attack range
+PASS PATH02 blocked path terminates
+PASS TARGET01 nearest valid target and stable tie
+PASS TIME01 heap time/phase/sequence ordering
+PASS SHOP01 deterministic independent seeds
+PASS SHOP02 reserve last copies and empty pool
+PASS SHOP03 50000 slots across 10000 fixed seeds
+PASS BUY01 insufficient gold is fully atomic
+PASS BUY02 stale version and offer rejected
+PASS MERGE01 chain merge preserves board identity and pool
+PASS MERGE02 full bench permits immediate merge
+PASS MERGE03 full bench rejects unrelated purchase atomically
+PASS MOVE01 cap rejection, swap, enemy-half rejection
+PASS TRAIT01 duplicate champions count once; modifiers do not accumulate
+PASS LEVEL01 exact boundary and maximum cap
+PASS HIT01 same-time mutual kill resolves as draw
+PASS HIT02 armor and scheduled hit timing
+PASS COMBAT01 frame chunk independence and unique occupancy
+PASS END01 timeout terminates and does not repeat
+PASS ECON01 interest before payout, lock, settlement once
+PASS PVE01 entire ten-round campaign reaches terminal state
+PASS STATE01 snapshots cannot mutate session
+PASS STATE02 mixed command sequences preserve invariants
+PASS FIELD01 hex centers, corners, adjacency match drawing
+PASS FIELD02 resize transform keeps pointer on correct tile
+PASS DRAG01 press does not move; release commits once
+PASS DRAG02 outside release and escape cancel preserve location
+PASS DRAG03 occupied destinations exchange; enemy area restores
+PASS DRAG04 selling releases pool and grants gold once
+PASS DRAG05 stale pickup and combat reject release
+PASS ITEM01 all fifteen recipes are unordered and complete
+PASS ITEM02 craft consumes two instances and preserves lineage
+PASS ITEM03 equip component auto-combines without double stats
+PASS ITEM04 full slots reject new item but permit component completion
+PASS ITEM05 unique and natural trait conflicts roll back
+PASS ITEM06 selling returns all equipment; full inventory is atomic
+PASS ITEM07 unit merge keeps three and returns overflow
+PASS ITEM08 overflow rewards remain pending and claim exactly once
+PASS ITEM09 stale equip and combat inputs are rejected
+PASS ITEM10 drag combines, equips, moves, cancels and releases once
+PASS TRAIT02 emblem on later duplicate contributes to union
+PASS TRAIT03 guard shield and item stats use common resolver
+PASS TRAIT04 striker third attack creates one bonus hit
+PASS TRAIT05 ranger speed and distance amp affect damage
+PASS EFFECT01 shields absorb, expire, and do not persist to owned state
+PASS EFFECT02 attack stacks cap and do not recursively proc
+PASS EFFECT03 temporary attack haste expires to baseline
+PASS EFFECT04 threshold shield activates once and expires
+PASS EFFECT05 threshold fury grows health and attack once
+PASS EFFECT06 burn true damage ticks three times without self-trigger
+PASS EFFECT07 reflection cannot trigger reflection
+PASS EFFECT08 sunfire applies nearby burn and giant slayer amplifies
+Result: 54/54 passed; elapsed=853ms

@@ -1,0 +1,7 @@
+{
+  "name": "TftPrototype.Core",
+  "rootNamespace": "TftPrototype.Core",
+  "references": [],
+  "autoReferenced": true,
+  "noEngineReferences": true
+}
